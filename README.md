@@ -17,6 +17,15 @@ No product code lives in this repository: only the manifest, the connection sett
 - Stamppa **27.3.2 or later**, installed on the same computer as Claude, and a Stamppa license.
 - In Stamppa, **Settings > AI assistant** turned on. To let Claude add or change markups, also tick "Let it add and change markups". Markups Claude adds are signed as made by the AI assistant, are one undo step and stay unsaved until you save.
 
+## Where it works
+
+| System | Claude Code | Cowork | Claude Desktop chat |
+|---|---|---|---|
+| macOS | Connection and the three skills tested | Not tested yet | Connect from Stamppa (Settings > AI assistant); the plugin connection is not relied on |
+| Windows | Not tested yet (set `STAMPPA_EXE`) | Not tested yet | Connect from Stamppa (Settings > AI assistant) |
+
+Reading drawings works without a Stamppa license; adding markups needs one.
+
 ## Installation
 
 ### Claude Code
